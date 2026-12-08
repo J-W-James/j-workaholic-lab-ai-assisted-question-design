@@ -26,3 +26,6 @@ V20: replace the default exam demonstration prompt with Grade 12 Mathematics B p
 V22: 幾何試題生成器（R、r、d 即時改值與存在性檢驗）。
 
 V24: two-level guided progress: all named activities in the active stage are visible and clickable. All three original V23 routes, destinations and teaching content remain unchanged.
+
+V25: 更新正式網站網址與 QR Code。
+正式網址：https://j-w-james.github.io/j-workaholic-lab-ai-assisted-question-design/
